@@ -17,3 +17,6 @@
 - franken-lines 
 - grammatical variations via comparing lemmatized editions - this one is a very far on the back burner possibility
 
+---
+
+take the phrase and search for it +1-2 additional words
